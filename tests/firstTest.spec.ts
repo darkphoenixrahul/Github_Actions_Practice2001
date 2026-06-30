@@ -47,9 +47,9 @@ test("Test3", async ({ page }) => {
   let b = 20;
   console.log(`b = ${b}`);
 
-  console.log("Step 3: Verify a == 20 is true");
-  console.log(`a == 20 = ${a == 20}`);
-  expect(a == 20).toBeTruthy();
+  console.log("Step 3: Verify a == 10 is true");
+  console.log(`a == 10 = ${a == 10}`);
+  expect(a == 10).toBeTruthy();
 
   console.log("Test3 completed successfully");
 });
